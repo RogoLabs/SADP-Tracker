@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:36:07.810738+00:00",
+  "generated_at": "2026-12-17T21:52:43.360312+00:00",
   "suppliers": [
     {
       "short_name": "redhat-SADP",
@@ -135589,7 +135589,7 @@
         },
         {
           "cve_id": "CVE-2026-114938",
-          "date_updated": "2026-12-08T12:59:52.463Z",
+          "date_updated": "2026-12-17T15:49:24.184Z",
           "data_types": [
             "affected",
             "references"
@@ -135603,6 +135603,26 @@
             {
               "vendor": "Siemens",
               "product": "Desigo CC Advanced Reporting V9"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "F-FX2061-XL_xx_x (SWING)"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "F-FXS2002 Sinteso Works"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "F-FXS2009 SintesoView"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "F-FXS7009 Cerberus Remote"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "F-FXS7212 Cerberus Engineering tool"
             },
             {
               "vendor": "Siemens",
