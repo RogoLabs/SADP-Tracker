@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:02:20.522916+00:00",
+  "generated_at": "2026-12-17T12:36:07.810738+00:00",
   "suppliers": [
     {
       "short_name": "redhat-SADP",
@@ -133100,6 +133100,214 @@
           "source": "sadp-pilot"
         },
         {
+          "cve_id": "CVE-2026-105519",
+          "date_updated": "2026-12-17T10:28:30.174Z",
+          "data_types": [
+            "affected",
+            "references"
+          ],
+          "file_path": "2026/105xxx/CVE-2026-105519.json",
+          "affected_products": [
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-21A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-29A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-32A / IPC PX-32A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-39A / IPC PX-39A / IPC PX-39A PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-54A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-56A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-59A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC MD-57A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-545A / IPC RW-545A / IPC RS-545A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-717A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-828A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-528A / IPC RW-548A / IPC RS-528A / IPC RS-548A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC1047E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC127E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227E / IPC277E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227G / IPC277G / IPC277G PRO / IPC327G / IPC377G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V2"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V3"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC327E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC377E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC427E / IPC477E / IPC477E PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC527G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC547J"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC627E / IPC627E-5 / IPC647E / IPC677E / IPC847E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V10.0"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V9.1"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "BMS - Brake Measurement System"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "Fleetware"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "PCK - Profile Check"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "PMS - Pantograph Measurement System"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "PSCK3D - Profile & Surface Check 3D"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "RailStudio"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SCK2D - Surface Check 2D"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SMS - Straightness Measuring Machine"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "UPMS - Under Press Measurement System"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "WCH - Wheel Check Hot"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "WPMS - Wheel Profile Measurement System"
+            }
+          ],
+          "source": "sadp-pilot"
+        },
+        {
           "cve_id": "CVE-2026-106174",
           "date_updated": "2026-11-10T12:49:57.561Z",
           "data_types": [
@@ -135973,13 +136181,17 @@
         },
         {
           "cve_id": "CVE-2026-142748",
-          "date_updated": "2026-12-14T19:58:27.948Z",
+          "date_updated": "2026-12-17T10:28:31.417Z",
           "data_types": [
             "affected",
             "references"
           ],
           "file_path": "2026/142xxx/CVE-2026-142748.json",
           "affected_products": [
+            {
+              "vendor": "Siemens",
+              "product": "COMOS Web"
+            },
             {
               "vendor": "Siemens",
               "product": "Desigo CC family V10"
@@ -136006,11 +136218,259 @@
             },
             {
               "vendor": "Siemens",
+              "product": "Siemens Unified Runtime Certification Manager"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "Siemens WinCC Webnavigator"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC BRAUMAT"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC D7-SYS"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-21A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-29A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-32A / IPC PX-32A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-39A / IPC PX-39A / IPC PX-39A PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-54A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-56A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-59A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC MD-57A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-545A / IPC RW-545A / IPC RS-545A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-717A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-828A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-528A / IPC RW-548A / IPC RS-528A / IPC RS-548A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC1047E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC127E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227E / IPC277E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227G / IPC277G / IPC277G PRO / IPC327G / IPC377G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V2"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V3"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC327E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC377E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC427E / IPC477E / IPC477E PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC527G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC547J"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC627E / IPC627E-5 / IPC647E / IPC677E / IPC847E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V10.0"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V9.1"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC S7-Fail-safe Configuration Tool (S7-FCT)"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC SISTAR"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC STEP 7 Safety V20"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Audit"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Calendar Options"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Datamonitor"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Essential Edition"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC IndustrialDataBridge"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC PerformanceMonitor"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC ProAgent"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Runtime Professional V18"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Runtime Professional V19"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Runtime Professional V20"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Runtime Professional V21"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC Unified SIQENCE"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC V7.5"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC V8.0"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC V8.1"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC WinCC V8.2"
+            },
+            {
+              "vendor": "Siemens",
               "product": "SiPass"
             },
             {
               "vendor": "Siemens",
               "product": "Siveillance Video"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "TIA Portal Cloud Connector"
             },
             {
               "vendor": "Siemens",
@@ -136061,7 +136521,7 @@
         },
         {
           "cve_id": "CVE-2026-145705",
-          "date_updated": "2026-12-14T19:58:29.189Z",
+          "date_updated": "2026-12-17T10:28:32.657Z",
           "data_types": [
             "affected",
             "references"
@@ -136091,6 +136551,158 @@
             {
               "vendor": "Siemens",
               "product": "SENTRON Powermanager V9"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-21A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-29A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-32A / IPC PX-32A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-39A / IPC PX-39A / IPC PX-39A PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-53B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-54A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-56A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC BX-59A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC MD-57A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-24A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC PX-28A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RC-545A / IPC RW-545A / IPC RS-545A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-717A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RS-828A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-528A / IPC RW-548A / IPC RS-528A / IPC RS-548A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543A"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC RW-543B"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC1047E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC127E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227E / IPC277E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC227G / IPC277G / IPC277G PRO / IPC327G / IPC377G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V2"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC3000 SMART V3"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC327E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC347G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC377E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC427E / IPC477E / IPC477E PRO"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC527G"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC547J"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC IPC627E / IPC627E-5 / IPC647E / IPC677E / IPC847E"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V10.0"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "SIMATIC PCS 7 V9.1"
             },
             {
               "vendor": "Siemens",
