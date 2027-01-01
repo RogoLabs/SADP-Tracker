@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:51:34.670413+00:00",
+  "generated_at": "2027-01-01T14:40:59.001814+00:00",
   "suppliers": [
     {
       "short_name": "redhat-SADP",
@@ -136455,6 +136455,34 @@
             {
               "vendor": "Siemens",
               "product": "Fortinet FortiOS"
+            }
+          ],
+          "source": "sadp-pilot"
+        },
+        {
+          "cve_id": "CVE-2026-127227",
+          "date_updated": "2027-01-01T14:31:15.733Z",
+          "data_types": [
+            "affected",
+            "references"
+          ],
+          "file_path": "2026/127xxx/CVE-2026-127227.json",
+          "affected_products": [
+            {
+              "vendor": "Siemens",
+              "product": "Industrial Edge Management Cloud"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "Industrial Edge Management Pro V1"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "Industrial Edge Management Pro V2"
+            },
+            {
+              "vendor": "Siemens",
+              "product": "Industrial Edge Management Virtual"
             }
           ],
           "source": "sadp-pilot"
